@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F430 Challenge</title>
+    <style>
+        /* --- Reset --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #000000, #8B0000);
+            color: white;
+            text-align: center;
+        }
+
+        h1, h2 {
+            margin: 20px 0;
+        }
+
+        h1 {
+            font-size: 3em;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ff0000, 0 0 20px #ff4500, 0 0 30px #ff0000; }
+            to { text-shadow: 0 0 20px #ff6347, 0 0 30px #ff0000, 0 0 40px #ff6347; }
+        }
+
+        p {
+            width: 80%;
+            margin: 10px auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* --- Image Card --- */
+        .card {
+            background: rgba(255, 0, 0, 0.1);
+            border: 2px solid #ff0000;
+            border-radius: 15px;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 850px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px #ff0000;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 0 30px #ff0000;
+        }
+
+        .price {
+            font-size: 2em;
+            color: #ff4500;
+            text-shadow: 0 0 10px #ff6347, 0 0 20px #ff0000;
+            margin: 20px 0;
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            margin: 40px 0 20px 0;
+            text-decoration: underline;
+            text-shadow: 0 0 10px #ff0000;
+        }
+
+         /* --- Footer --- */
+    footer {
+        background: #1a0000;
+        color: #fff;
+        padding: 60px 20px;
+        margin-top: 40px;
+        text-align: left;
+    }
+
+    footer h2 {
+        color: #ff0000;
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+
+    footer p {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #f0f0f0;
+    }
+
+    .footer-section {
+        max-width: 1200px;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .footer-section div {
+        flex: 1 1 250px;
+        margin: 20px;
+    }
+
+    .social-icons a {
+        color: #ff0000;
+        margin-right: 15px;
+        font-size: 1.5em;
+        text-decoration: none;
+        transition: transform 0.3s;
+    }
+
+    .social-icons a:hover {
+        transform: scale(1.2);
+    }
+
+    @media (max-width: 768px) {
+        .footer-section {
+            flex-direction: column;
+            align-items: center;
+        }
+        .footer-section div {
+            margin: 10px 0;
+        }
+    }
+
+    </style>
+</head>
+<body>
+
+    <h1>Ferrari F430 Challenge</h1>
+
+    <p>
+        Designed by Pininfarina in collaboration with Frank Stephenson, the F430's styling improved aerodynamics over its predecessor, the 360. 
+        Despite sharing the same chassis, the car looked dramatically different with Enzo-inspired rear tail lights, Testarossa-style mirrors, and front bumper oval openings reminiscent of 1960s Ferrari race cars.
+    </p>
+
+    <div class="card">
+        <img src="C:/Users/ASUS/Desktop/cars/200.webp" alt="Ferrari F430 Front View">
+    </div>
+
+    <div class="card">
+        <img src="C:/Users/ASUS/Desktop/cars/20.jpg" alt="Ferrari F430 Side View">
+    </div>
+
+   <audio id="myAudio">
+  <source src="C:\Users\ASUS\Downloads\34.mp3" type="audio/mpeg">
+  <source src="your-audio-file.ogg" type="audio/ogg">
+  Your browser does not support the audio element.
+</audio>
+
+<button onclick="playAudio()" type="button">Play Audio</button>
+<button onclick="pauseAudio()" type="button">Pause Audio</button>
+
+<script>
+var x = document.getElementById("myAudio"); 
+
+function playAudio() { 
+  x.play(); 
+} 
+
+function pauseAudio() { 
+  x.pause(); 
+} 
+</script>
+
+    <div class="price">🌀 Price: $75,196</div>
+
+    <div class="section-title">Founder of Ferrari</div>
+
+    <div class="card">
+        <img src="C:/Users/ASUS/Desktop/cars/en.jpg" alt="Enzo Ferrari">
+        <p>
+            Founded in 1939 by Enzo Ferrari (1898–1988), the company built its first car in 1940, adopted its current name in 1945, 
+            and began producing its current line of road cars in 1947.
+        </p>
+    </div>
+
+    
+
+    
+
+    <!-- Big Footer -->
+<footer>
+    <div class="footer-section">
+        <div>
+            <h2>About Ferrari</h2>
+            <p>
+                Ferrari is an Italian luxury sports car manufacturer founded by Enzo Ferrari in 1939. 
+                Known for its iconic red cars and racing heritage, Ferrari represents speed, innovation, and luxury.
+            </p>
+        </div>
+        <div>
+            <h2>Contact</h2>
+            <p>Email: contact@ferrari.com</p>
+            <p>Phone: +39 0536 949111</p>
+            <p>Address: Maranello, Italy</p>
+        </div>
+        <div>
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <a href="#" target="_blank">🌐</a>
+                <a href="#" target="_blank">🐦</a>
+                <a href="#" target="_blank">📸</a>
+                <a href="#" target="_blank">👍</a>
+            </div>
+        </div>
+    </div>
+    <p style="text-align:center; margin-top:40px;">&copy; 2025 Ferrari F430 Challenge. All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>
